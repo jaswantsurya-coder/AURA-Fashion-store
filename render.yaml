@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: amazon-3d-api
+    env: node
+    rootDir: apps/api
+    buildCommand: pnpm install && pnpm prisma generate && pnpm prisma migrate deploy && pnpm build
+    startCommand: pnpm start:prod
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: PORT
+        value: 4000
