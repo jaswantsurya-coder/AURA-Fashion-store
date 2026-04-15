@@ -1,36 +1,38 @@
-# Amazon 3D E-Commerce Store
+# AURA: Architectural 3D Fashion Archive
 
-A full-stack e-commerce platform with 3D product showroom.
+A premium, design-forward e-commerce platform featuring immersive 3D showrooms and high-fidelity editorial curation.
 
-## Tech Stack
-- **Frontend**: Next.js 14, React Three Fiber, TailwindCSS, Stripe
+## 🏺 Localhost Development Links
+
+The application is configured for a professional local environment:
+
+- **Storefront (AURA):** [http://localhost:3000](http://localhost:3000)
+- **Archive Explorer (Shop):** [http://localhost:3000/shop](http://localhost:3000/shop)
+- **Immersive Selection (3D Showroom):** [http://localhost:3000/showroom](http://localhost:3000/showroom)
+- **API Documentation:** [http://localhost:4000](http://localhost:4000)
+
+---
+
+## 🛠 Tech Stack
+- **Frontend**: Next.js 14, React Three Fiber (3D), TailwindCSS
 - **Backend**: NestJS, Prisma ORM, PostgreSQL
-- **Payments**: Stripe + Google Pay via Stripe
+- **Aesthetic**: Premium Editorial (Playfair Display, Tactile Cream & Deep Emerald)
 - **Analytics**: PostHog
-- **Email**: Resend
+- **Infrastructure**: Turborepo
 
-## Getting Started
+## 🚀 Getting Started
+
+Ensure Docker is running, then execute the following:
 
 ```bash
 docker compose up -d
 pnpm install
 pnpm db:generate
-pnpm --filter api prisma migrate dev --name init_postgres
+pnpm --filter api prisma migrate dev --name init_aura
 pnpm db:seed
 pnpm dev
 ```
 
-## Routes
+---
 
-### Frontend
-- `/` — Homepage
-- `/shop` — Shop with search/filter
-- `/product/[slug]` — Product detail + 3D viewer
-- `/showroom` — 3D Showroom
-- `/cart` — Cart
-- `/checkout` — Checkout (Stripe)
-- `/login` / `/register` — Auth
-- `/account` — Account
-- `/wishlist` — Wishlist
-- `/orders` — Order history
-- `/admin` — Admin dashboard
+© 2024 AURA. SUSTAINABLY CRAFTED FOR THE MODERN ARCHITECTURAL HOME.
